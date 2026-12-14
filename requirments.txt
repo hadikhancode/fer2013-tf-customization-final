@@ -1,0 +1,10 @@
+tensorflow>=2.13
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+tensorboard
+pytest
+kagglehub

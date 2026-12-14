@@ -1,0 +1,49 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Train: Baseline",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": ["--model", "baseline"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train: Augmented",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": ["--model", "augmented"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train: Transfer",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": ["--model", "transfer"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train: Custom",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "args": ["--model", "custom"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Evaluate",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.evaluate",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

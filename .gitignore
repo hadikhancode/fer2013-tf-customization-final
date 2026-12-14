@@ -1,0 +1,23 @@
+# Environments
+.venv/
+venv/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+
+# Training outputs
+logs/
+checkpoints/
+*.keras
+*.weights.h5
+
+# OS / Editor
+.DS_Store
