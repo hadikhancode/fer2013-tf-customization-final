@@ -4,7 +4,7 @@ DSCI 419 Deep Learning, Final Project — Hadi Khan
 
 An on-device facial expression recognizer for the 7 FER-2013 emotions (angry, disgust, fear, happy, neutral, sad, surprise), built from custom Keras components (Swish/HardSwish activations, ResidualConv and Squeeze-Excite layers, label-smoothing and focal losses, streaming macro-F1 and top-k metrics) and benchmarked against baseline, augmented and MobileNetV2 transfer-learning models.
 
-**Submission commit:** `COMMIT_HASH` (tag `v1.0-submission`)
+**Submission commit:** `489a9a0121fac88f8b503ab11e5fa310fe147d8f` (tag `v1.0-submission`)
 **Report:** [report.md](report.md)
 
 ## Repository layout
